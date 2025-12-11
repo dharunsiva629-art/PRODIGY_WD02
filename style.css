@@ -1,0 +1,23 @@
+body { display:flex; justify-content:center;
+     align-items:center; 
+     height:100vh;
+      background:#f0f0f0; 
+      font-family:Arial;
+      background-image: url(intern.png);
+     }
+.stopwatch { 
+    text-align:center;
+ }
+button { 
+    margin:5px; 
+    padding:10px 20px; 
+    font-size:16px; 
+    color: aqua;
+}
+h2{
+    font-size: 18px;
+    font-display: fallback;
+}
+:hover{
+    color: black;
+}
