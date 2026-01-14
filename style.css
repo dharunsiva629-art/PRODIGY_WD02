@@ -4,7 +4,7 @@ body { display:flex; justify-content:center;
       background:#f0f0f0; 
       font-family:Arial;
       background-image: url(intern.png);
-     }
+    }
 .stopwatch { 
     text-align:center;
  }
